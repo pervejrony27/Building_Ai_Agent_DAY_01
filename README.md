@@ -18,8 +18,8 @@ It demonstrates how to build and run your first **AI Agent** and **Multi-Agent S
 
 1. Open the notebook on **Kaggle** or **Jupyter Notebook**.  
 2. Run all cells in:
-   - `prompt_to_agent.ipynb` to test a single AI agent.  
-   - `multi_agent_system.ipynb` to test agent collaboration.  
+   - `day-1a-ai-agent.ipynb` to test a single AI agent.  
+   - `day-1b-multi-agent.ipynb` to test agent collaboration.  
 3. Review the output for agent responses and communication flow.
 
 ---
