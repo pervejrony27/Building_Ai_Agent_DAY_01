@@ -7,10 +7,10 @@ It demonstrates how to build and run your first **AI Agent** and **Multi-Agent S
 
 ## Files
 
-1. **prompt_to_agent.ipynb** – Builds and runs a single AI agent using Gemini and ADK.  
+1. **day-1a-ai-agent.ipynb** – Builds and runs a single AI agent using Gemini and ADK.  
    The agent can use Google Search to answer questions with real-time information.
 
-2. **multi_agent_system.ipynb** – Demonstrates a simple multi-agent setup where multiple specialized agents work together to complete tasks.
+2. **day-1b-multi-agent.ipynb** – Demonstrates a simple multi-agent setup where multiple specialized agents work together to complete tasks.
 
 ---
 
