@@ -40,4 +40,4 @@ By completing this exercise, you will:
 - Kaggle Notebooks
 - NotebookLM (for reading and summaries)
 
-- Completed
+- Completed day 01
