@@ -39,3 +39,5 @@ By completing this exercise, you will:
 - Agent Development Kit (ADK)
 - Kaggle Notebooks
 - NotebookLM (for reading and summaries)
+
+- Completed
